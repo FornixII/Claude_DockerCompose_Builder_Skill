@@ -94,12 +94,9 @@ Create a `.env.example` file containing every environment variable referenced in
 
 ## Step 4: Generate Dockerfile (if needed)
 
-If no `Dockerfile` exists in the project root, generate one appropriate for the detected stack:
-- Use multi-stage builds where appropriate
-- Use specific base image version tags
-- Follow the principle of least privilege (non-root user)
-- Optimize layer caching (copy dependency files first, then source)
-- Include a `.dockerignore` file
+If no `Dockerfile` exists in the project root, generate one appropriate for the detected stack.
+
+Consult [dockerfile-templates.md](dockerfile-templates.md) for language-specific multi-stage Dockerfile patterns with non-root users, optimized layer caching, and `.dockerignore` files.
 
 ## Step 5: Output Summary
 
